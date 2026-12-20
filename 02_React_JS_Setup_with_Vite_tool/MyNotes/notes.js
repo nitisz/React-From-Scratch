@@ -7,6 +7,12 @@
     - make react app
     
 
-2. 
+2. Why Vite for React Setup
+    - vite is fast development server and build tool
+    - efficient production build
+    - simple configuration
+    - typescript support
+    - vite support feature like CSS pre-processor, CSS modules
+
 
 */
